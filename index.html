@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>เรือนไม้งาม Cafe | คาเฟ่บ้านไม้ ศรีเมืองใหม่ อุบลราชธานี</title>
+  <meta name="description" content="เรือนไม้งาม Cafe ร้านกาแฟบรรยากาศอบอุ่น อ.ศรีเมืองใหม่ จ.อุบลราชธานี กาแฟรสชาติเยี่ยม เมนูหลากหลาย ที่จอดรถฟรี" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="antialiased">
+  <div class="liquid-bg" aria-hidden="true">
+    <div class="liquid-blob liquid-blob-1"></div>
+    <div class="liquid-blob liquid-blob-2"></div>
+    <div class="liquid-blob liquid-blob-3"></div>
+  </div>
+
+  <!-- Navigation -->
+  <header id="nav" class="section-layer fixed top-0 left-0 right-0 z-50 px-4 sm:px-6 pt-4 transition-all duration-300">
+    <div class="max-w-6xl mx-auto w-content-width">
+      <div class="mx-auto flex items-center justify-between card rounded-theme p-3 pl-6 h-fit relative w-full">
+        <button type="button" data-href="hero" class="cursor-pointer bg-transparent border-none p-0">
+          <h2 class="text-xl font-medium text-foreground">เรือนไม้งาม</h2>
+        </button>
+
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 hidden md:flex gap-6 items-center text-foreground">
+          <div>
+            <button type="button" data-href="about" aria-label="บรรยากาศ" class="nav-link !text-base">บรรยากาศ</button>
+          </div>
+          <div>
+            <button type="button" data-href="services" aria-label="เมนู" class="nav-link !text-base">เมนู</button>
+          </div>
+          <div>
+            <button type="button" data-href="testimonials" aria-label="รีวิว" class="nav-link !text-base">รีวิว</button>
+          </div>
+          <div>
+            <button type="button" data-href="contact" aria-label="ติดต่อ" class="nav-link !text-base">ติดต่อ</button>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-3">
+          <button id="menu-btn" type="button" class="md:hidden p-2 text-foreground bg-transparent border-none cursor-pointer" aria-label="เปิดเมนู">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+          </button>
+          <button type="button" data-href="maps" aria-label="เส้นทาง" class="directional-button text-primary-cta-text hidden sm:flex">
+            <div class="directional-button-bg primary-button"></div>
+            <div class="directional-button-circle-wrap">
+              <div class="directional-button-circle bg-foreground"></div>
+            </div>
+            <span class="directional-button-text">เส้นทาง</span>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-menu" class="hidden md:hidden card rounded-theme mt-2 p-4 flex flex-col gap-3 text-foreground font-medium">
+        <button type="button" data-href="about" class="nav-link-mobile text-left">บรรยากาศ</button>
+        <button type="button" data-href="services" class="nav-link-mobile text-left">เมนู</button>
+        <button type="button" data-href="testimonials" class="nav-link-mobile text-left">รีวิว</button>
+        <button type="button" data-href="contact" class="nav-link-mobile text-left">ติดต่อ</button>
+        <button type="button" data-href="maps" class="directional-button text-primary-cta-text w-full sm:hidden">
+          <div class="directional-button-bg primary-button"></div>
+          <div class="directional-button-circle-wrap">
+            <div class="directional-button-circle bg-foreground"></div>
+          </div>
+          <span class="directional-button-text">เส้นทาง</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="hero" class="section-layer hero-section hero-gradient min-h-screen flex items-center pt-28">
+    <div class="hero-bg" aria-hidden="true">
+      <img src="hero.jpg" alt="" />
+    </div>
+    <div class="hero-overlay" aria-hidden="true"></div>
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-20 w-full">
+      <div class="grid lg:grid-cols-2 gap-8 items-center">
+        <div class="liquid-card liquid-card-lg p-8 sm:p-10 reveal fade-up">
+          <p class="text-[#e0e7ff] font-medium tracking-wide mb-3">ร้านกาแฟ · ศรีเมืองใหม่ อุบลราชธานี</p>
+          <h1 class="reveal fade-up reveal-delay-1 text-4xl sm:text-5xl lg:text-6xl font-bold text-white leading-tight mb-4">
+            เรือนไม้งาม Cafe
+          </h1>
+          <p class="reveal fade-up reveal-delay-2 text-lg text-white/90 mb-6 leading-relaxed">
+            คาเฟ่บ้านไม้ริมน้ำคราม บรรยากาศอบอุ่น วิวสวย — มีสนามเด็กเล่น ที่จอดรถฟรี และพื้นที่จัดเลี้ยงพร้อมดนตรีสด
+          </p>
+          <div class="reveal fade-up reveal-delay-3 flex flex-wrap gap-3 items-center mb-8">
+            <span class="liquid-chip text-white">★ 3.7 <span class="text-white/80">(15 รีวิว)</span></span>
+            <span class="liquid-chip text-white">฿1–200 ต่อคน</span>
+          </div>
+          <div class="reveal fade-in-left flex flex-wrap gap-4">
+            <a href="#services" class="liquid-btn liquid-btn-primary">ดูเมนู</a>
+            <a href="#contact" class="liquid-btn liquid-btn-secondary">เส้นทางมาร้าน</a>
+          </div>
+        </div>
+        <div class="liquid-img-frame hero-side-img reveal fade-in-right hidden lg:block">
+          <img src="hero-pond.jpg" alt="เรือนไม้งาม Cafe ริมบ่อน้ำคราม" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Us -->
+  <section id="about" class="section-layer py-20 section-muted">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="grid lg:grid-cols-2 gap-8 items-stretch mb-14">
+        <div class="liquid-card p-8 reveal fade-in-left flex flex-col justify-center">
+          <span class="text-[#3b82f6] font-semibold text-sm uppercase tracking-wider">About Us</span>
+          <h2 class="text-3xl sm:text-4xl font-bold text-[#0f172a] mt-2 mb-4">เรือนไม้งาม — มีแต่ไม้งามๆ</h2>
+          <p class="text-[#1e3a5f] leading-relaxed mb-4">
+            ร้านคาเฟ่เปิดใหม่ในอำเภอศรีเมืองใหม่ จังหวัดอุบลราชธานี ตั้งริมบ่อน้ำคราม บรรยากาศดี วิวสวย ความอบอุ่นแบบบ้านไม้ สมชื่อเรือนไม้งาม
+          </p>
+          <p class="text-[#1e3a5f] leading-relaxed">
+            นั่งรับประทานที่ร้านได้ มีที่นั่งกลางแจ้ง บริการเสิร์ฟที่โต๊ะ เหมาะทั้งขาจร ครอบครัว และกลุ่มเพื่อน — มีสถานที่จัดเลี้ยงสำหรับกรุ๊ป พร้อมดนตรีสด
+          </p>
+        </div>
+        <div class="reveal fade-in-right grid grid-cols-2 gap-4">
+          <div class="liquid-img-frame col-span-2 h-56 sm:h-64">
+            <img src="rainbow-pond.jpg" alt="บ่อน้ำครามและน้ำพุ เรือนไม้งาม" />
+          </div>
+          <div class="liquid-img-frame h-40">
+            <img src="cafe-sign.jpg" alt="ป้ายเรือนไม้งาม cafe" />
+          </div>
+          <div class="liquid-img-frame h-40 mt-6">
+            <img src="cafe-teepee.jpg" alt="ที่นั่งกลางแจ้งและเต็นท์" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Gallery -->
+      <div class="liquid-card p-6 sm:p-8 reveal fade-up">
+        <div class="text-center mb-8">
+          <span class="text-[#3b82f6] font-semibold text-sm">Gallery</span>
+          <h3 class="text-2xl sm:text-3xl font-bold text-[#0f172a] mt-2">บรรยากาศร้าน</h3>
+          <p class="text-[#1e3a5f] text-sm mt-2">บ้านไม้ริมน้ำ · กลางวันและยามเย็น</p>
+        </div>
+        <div class="gallery-bento">
+          <figure class="gallery-item gallery-item--hero reveal fade-up">
+            <div class="liquid-img-frame h-full">
+              <img src="pond-aerial.jpg" alt="มุมสูงบ่อน้ำและศาลาไม้" loading="lazy" />
+            </div>
+            <figcaption class="gallery-caption">มุมมองบ่อน้ำคราม</figcaption>
+          </figure>
+          <figure class="gallery-item gallery-item--tall reveal fade-in-right">
+            <div class="liquid-img-frame h-full">
+              <img src="sakura-pond.jpg" alt="ศาลาไม้ริมน้ำ ต้นไม้บานสีชมพู" loading="lazy" />
+            </div>
+            <figcaption class="gallery-caption">ศาลาริมน้ำยามเย็น</figcaption>
+          </figure>
+          <figure class="gallery-item gallery-item--wide reveal fade-in-left">
+            <div class="liquid-img-frame h-full min-h-[180px]">
+              <img src="bar-pond.jpg" alt="บาร์ไม้ live edge ริมน้ำพุ" loading="lazy" />
+            </div>
+            <figcaption class="gallery-caption">บาร์ไม้ริมน้ำพุ</figcaption>
+          </figure>
+          <figure class="gallery-item gallery-item--sm reveal fade-up">
+            <div class="liquid-img-frame h-full min-h-[160px]">
+              <img src="walkway.jpg" alt="ทางเดินไม้ริมบ่อ" loading="lazy" />
+            </div>
+            <figcaption class="gallery-caption">ทางเดินริมบ่อ</figcaption>
+          </figure>
+          <figure class="gallery-item gallery-item--sm reveal fade-up">
+            <div class="liquid-img-frame h-full min-h-[160px]">
+              <img src="cafe-water.jpg" alt="ตัวร้านริมน้ำ" loading="lazy" />
+            </div>
+            <figcaption class="gallery-caption">ตัวร้านริมน้ำ</figcaption>
+          </figure>
+          <figure class="gallery-item gallery-item--md reveal fade-in-right">
+            <div class="liquid-img-frame h-full min-h-[160px]">
+              <img src="hero-evening.jpg" alt="ยามเย็น ไฟสตริงริมบ่อ" loading="lazy" />
+            </div>
+            <figcaption class="gallery-caption">บรรยากาศยามเย็น</figcaption>
+          </figure>
+          <figure class="gallery-item gallery-item--md reveal fade-in-left">
+            <div class="liquid-img-frame h-full min-h-[160px]">
+              <img src="signpost.jpg" alt="ป้ายบอกทางภายในร้าน" loading="lazy" />
+            </div>
+            <figcaption class="gallery-caption">พื้นที่กว้างในร้าน</figcaption>
+          </figure>
+          <figure class="gallery-item gallery-item--sm reveal fade-up">
+            <div class="liquid-img-frame h-full min-h-[160px]">
+              <img src="pond-wide.jpg" alt="น้ำครามและฟ้าสดใส" loading="lazy" />
+            </div>
+            <figcaption class="gallery-caption">วิวฟ้ากว้าง</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu -->
+  <section id="services" class="section-layer py-20 section-muted">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="liquid-card p-8 mb-10 text-center reveal fade-up">
+        <span class="text-[#3b82f6] font-semibold text-sm">Menu</span>
+        <h2 class="text-3xl sm:text-4xl font-bold text-[#0f172a] mt-2">เมนูเครื่องดื่ม</h2>
+        <p class="text-[#1e3a5f] mt-2">กาแฟ · มัทฉะ · ชา · โซดา · นม · สมูทตี้</p>
+      </div>
+      <div class="liquid-card p-0 overflow-hidden mb-8 reveal fade-up menu-banner">
+        <img src="bar-pond.jpg" alt="มุมชิลๆ ริมบ่อน้ำ เรือนไม้งาม" loading="lazy" />
+      </div>
+      <div id="menu-tabs" class="reveal fade-up flex flex-wrap justify-center gap-2 mb-8"></div>
+      <div id="menu-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" class="section-layer py-20 section-muted">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="liquid-card p-8 mb-12 text-center reveal fade-up">
+        <span class="text-[#3b82f6] font-semibold text-sm">Features</span>
+        <h2 class="text-3xl sm:text-4xl font-bold text-[#0f172a] mt-2">ทำไมต้องมาเรือนไม้งาม</h2>
+      </div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="liquid-card liquid-card-sm p-6 reveal fade-up">
+          <img src="bar-pond.jpg" alt="" class="feature-img" loading="lazy" />
+          <h3 class="font-semibold text-[#0f172a] mb-2">กาแฟรสชาติเยี่ยม</h3>
+          <p class="text-[#1e3a5f] text-sm">เมนูกาแฟและเครื่องดื่มหลากหลาย ตัวเลือกชาสุดเลิศ</p>
+        </div>
+        <div class="liquid-card liquid-card-sm p-6 reveal fade-up reveal-delay-1">
+          <img src="cafe-teepee.jpg" alt="" class="feature-img" loading="lazy" />
+          <h3 class="font-semibold text-[#0f172a] mb-2">ที่นั่งกลางแจ้ง</h3>
+          <p class="text-[#1e3a5f] text-sm">บรรยากาศอบอุ่น เป็นกันเอง วิวสวยรอบร้าน</p>
+        </div>
+        <div class="liquid-card liquid-card-sm p-6 reveal fade-up reveal-delay-2">
+          <img src="pond-wide.jpg" alt="" class="feature-img" loading="lazy" />
+          <h3 class="font-semibold text-[#0f172a] mb-2">ที่จอดรถฟรี</h3>
+          <p class="text-[#1e3a5f] text-sm">ลานจอดกว้าง จอดริมถนนได้ ไม่เสียค่าใช้จ่าย</p>
+        </div>
+        <div class="liquid-card liquid-card-sm p-6 reveal fade-in-left">
+          <img src="rainbow-pond.jpg" alt="" class="feature-img" loading="lazy" />
+          <h3 class="font-semibold text-[#0f172a] mb-2">เหมาะสำหรับเด็ก</h3>
+          <p class="text-[#1e3a5f] text-sm">มีสนามเด็กเล่น ครอบครัวมาพักผ่อนได้สบาย</p>
+        </div>
+        <div class="liquid-card liquid-card-sm p-6 reveal fade-up">
+          <img src="hero-evening.jpg" alt="" class="feature-img" loading="lazy" />
+          <h3 class="font-semibold text-[#0f172a] mb-2">จัดเลี้ยงกรุ๊ป</h3>
+          <p class="text-[#1e3a5f] text-sm">พื้นที่จัดงานเลี้ยง พร้อมดนตรีสด</p>
+        </div>
+        <div class="liquid-card liquid-card-sm p-6 reveal fade-in-right">
+          <img src="walkway.jpg" alt="" class="feature-img" loading="lazy" />
+          <h3 class="font-semibold text-[#0f172a] mb-2">เสิร์ฟที่โต๊ะ</h3>
+          <p class="text-[#1e3a5f] text-sm">นั่งรับประทานที่ร้าน มีห้องน้ำ</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="testimonials" class="section-layer py-20 section-muted">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="liquid-card p-8 mb-12 text-center reveal fade-up">
+        <span class="text-[#3b82f6] font-semibold text-sm">Testimonials</span>
+        <h2 class="text-3xl sm:text-4xl font-bold text-[#0f172a] mt-2">เสียงจากลูกค้า</h2>
+        <p class="text-[#1e3a5f] mt-2">★ 3.7 จาก 15 ความเห็น</p>
+      </div>
+      <div class="liquid-img-frame mb-8 h-48 sm:h-64 reveal fade-up max-w-3xl mx-auto">
+        <img src="hero-evening.jpg" alt="บรรยากาศยามเย็น เรือนไม้งาม" loading="lazy" />
+      </div>
+      <div class="grid md:grid-cols-3 gap-6">
+        <blockquote class="liquid-card p-6 reveal fade-in-left">
+          <p class="text-[#0f172a] mb-4">"สถานที่สวย อาหารอร่อยค่ะ"</p>
+          <footer class="text-sm text-[#1e3a5f]">— ลูกค้า Google</footer>
+        </blockquote>
+        <blockquote class="liquid-card p-6 reveal fade-up">
+          <p class="text-[#0f172a] mb-4">"เลี้ยงสำหรับกรุ๊ป ดนตรีสด"</p>
+          <footer class="text-sm text-[#1e3a5f]">— ลูกค้า Google</footer>
+        </blockquote>
+        <blockquote class="liquid-card p-6 reveal fade-in-right">
+          <p class="text-[#0f172a] mb-4">"บรรยากาศดี อาหารอร่อย"</p>
+          <footer class="text-sm text-[#1e3a5f]">— ลูกค้า Google</footer>
+        </blockquote>
+        <article class="liquid-card p-6 reveal fade-up md:col-span-3">
+          <div class="flex gap-1 text-amber-400 mb-2">★★★★★</div>
+          <p class="text-[#0f172a] leading-relaxed mb-3">ร้านคาเฟ่เปิดใหม่ อ.ศรีเมืองใหม่ จ.อุบลราชธานี บรรยากาศดี วิวสวย มีความหลากหลาย มีสนามเด็กเล่น ลาดจอดรถกว้าง จอดรถได้จำนวนมาก อาหารอร่อย สมกับเรือนไม้งาม</p>
+          <footer class="text-sm text-[#1e3a5f]">ออนซอน ไร่ไผ่แก้ว Channel · Local Guide</footer>
+        </article>
+        <article class="liquid-card p-6 reveal fade-in-left">
+          <p class="text-[#0f172a] leading-relaxed mb-3">Great coffee and food in a wonderful setting at the aptly named Beautiful Wooden House Cafe. ❤️</p>
+          <footer class="text-sm text-[#1e3a5f]">Sean Mahoney</footer>
+        </article>
+        <article class="liquid-card p-6 reveal fade-in-right md:col-span-2">
+          <p class="text-[#0f172a] leading-relaxed mb-3">มาเยือนครั้งที่ 2 พาเพื่อนมาชิม ชมบรรยากาศดีๆ</p>
+          <footer class="text-sm text-[#1e3a5f]">ลูกค้าที่มาเยือนซ้ำ · 3 เดือนที่แล้ว</footer>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="section-layer py-20 section-muted">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6">
+      <div class="liquid-card p-8 mb-10 text-center reveal fade-up">
+        <span class="text-[#3b82f6] font-semibold text-sm">FAQ</span>
+        <h2 class="text-3xl sm:text-4xl font-bold text-[#0f172a] mt-2">คำถามที่พบบ่อย</h2>
+      </div>
+      <div class="space-y-3">
+        <details class="faq-item liquid-card liquid-card-sm p-4 reveal fade-up group">
+          <summary class="font-medium text-[#0f172a] cursor-pointer list-none flex justify-between items-center">
+            ราคาเฉลี่ยต่อคนเท่าไร?
+            <span class="faq-chevron transition-transform text-[#3b82f6]">▼</span>
+          </summary>
+          <p class="mt-3 text-[#1e3a5f] text-sm">ประมาณ ฿1–200 ต่อคน ขึ้นกับเมนูที่สั่ง</p>
+        </details>
+        <details class="faq-item liquid-card liquid-card-sm p-4 reveal fade-up">
+          <summary class="font-medium text-[#0f172a] cursor-pointer list-none flex justify-between items-center">
+            มีที่จอดรถไหม?
+            <span class="faq-chevron transition-transform text-[#3b82f6]">▼</span>
+          </summary>
+          <p class="mt-3 text-[#1e3a5f] text-sm">มีที่จอดรถฟรี ลานกว้าง และจอดริมถนนได้ไม่เสียค่าใช้จ่าย</p>
+        </details>
+        <details class="faq-item liquid-card liquid-card-sm p-4 reveal fade-up">
+          <summary class="font-medium text-[#0f172a] cursor-pointer list-none flex justify-between items-center">
+            เหมาะกับครอบครัวและเด็กไหม?
+            <span class="faq-chevron transition-transform text-[#3b82f6]">▼</span>
+          </summary>
+          <p class="mt-3 text-[#1e3a5f] text-sm">เหมาะมาก มีสนามเด็กเล่น และบรรยากาศอบอุ่นเป็นกันเอง</p>
+        </details>
+        <details class="faq-item liquid-card liquid-card-sm p-4 reveal fade-up">
+          <summary class="font-medium text-[#0f172a] cursor-pointer list-none flex justify-between items-center">
+            จัดงานเลี้ยงกรุ๊ปได้ไหม?
+            <span class="faq-chevron transition-transform text-[#3b82f6]">▼</span>
+          </summary>
+          <p class="mt-3 text-[#1e3a5f] text-sm">มีพื้นที่จัดเลี้ยงสำหรับกรุ๊ป และมีดนตรีสดในบางช่วง</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section-layer py-20 section-muted">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="grid lg:grid-cols-2 gap-10 items-start">
+        <div class="liquid-card p-8 reveal fade-in-left">
+          <div class="contact-visual">
+            <img src="cafe-water.jpg" alt="ที่ตั้งร้าน เรือนไม้งาม ริมน้ำ" loading="lazy" />
+          </div>
+          <span class="text-[#3b82f6] font-semibold text-sm">Contact</span>
+          <h2 class="text-3xl sm:text-4xl font-bold text-[#0f172a] mt-2 mb-4">มาเยือนเรา</h2>
+          <address class="not-italic text-[#1e3a5f] space-y-3 mb-6">
+            <p>📍 เรือนไม้งาม Cafe<br />ตำบลนาคำ อำเภอศรีเมืองใหม่<br />จังหวัดอุบลราชธานี 34250</p>
+            <p>🗺️ Plus Code: F7MM+7M</p>
+            <p>💰 ฿1–200 ต่อคน · นั่งรับประทานที่ร้าน</p>
+          </address>
+          <a href="https://www.google.com/maps/search/?api=1&query=เรือนไม้งาม+cafe+ศรีเมืองใหม่+อุบลราชธานี" target="_blank" rel="noopener" class="liquid-btn liquid-btn-primary inline-flex">เปิดใน Google Maps</a>
+        </div>
+        <div class="liquid-card p-6 reveal fade-in-right">
+          <h3 class="font-semibold text-[#0f172a] mb-4">ส่งข้อความถึงร้าน</h3>
+          <p id="form-status" class="hidden mb-4 text-sm rounded-xl px-4 py-3" role="status"></p>
+          <form id="contact-form" class="space-y-4" method="POST">
+            <input type="hidden" name="_subject" value="ติดต่อจากเว็บเรือนไม้งาม Cafe" />
+            <input type="hidden" name="_template" value="table" />
+            <input type="hidden" name="_captcha" value="false" />
+            <input type="text" name="_honey" class="hidden" tabindex="-1" autocomplete="off" />
+            <input type="text" name="name" placeholder="ชื่อ" required class="liquid-input" autocomplete="name" />
+            <input type="email" name="email" placeholder="อีเมลของคุณ (สำหรับให้ร้านตอบกลับ)" class="liquid-input" autocomplete="email" />
+            <input type="tel" name="phone" placeholder="เบอร์โทร" class="liquid-input" autocomplete="tel" />
+            <textarea name="message" rows="4" placeholder="ข้อความ" required class="liquid-input resize-none"></textarea>
+            <button type="submit" id="contact-submit" class="liquid-btn liquid-btn-primary w-full">ส่งข้อความ</button>
+          </form>
+          <p class="text-[#1e3a5f] text-xs mt-3">ข้อความจะถูกส่งไปยังอีเมลร้าน</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="section-layer liquid-footer text-white py-12">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+        <div>
+          <p class="font-semibold text-lg">เรือนไม้งาม Cafe</p>
+          <p class="text-white/70 text-sm mt-1">Rustic · Warm · Professional Hospitality</p>
+        </div>
+        <nav class="flex flex-wrap gap-6 text-sm text-white/80">
+          <a href="#about" class="hover:text-white transition-colors">เกี่ยวกับ</a>
+          <a href="#services" class="hover:text-white transition-colors">เมนู</a>
+          <a href="#contact" class="hover:text-white transition-colors">ติดต่อ</a>
+        </nav>
+      </div>
+      <p class="text-center text-white/50 text-sm mt-8">© 2026 เรือนไม้งาม Cafe · ศรีเมืองใหม่ อุบลราชธานี</p>
+    </div>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="menu-data.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
